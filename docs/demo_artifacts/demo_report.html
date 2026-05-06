@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Agentic HR Compliance Copilot Demo Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #16201c;
+      --muted: #61706a;
+      --line: #d9e2dd;
+      --panel: #f7faf8;
+      --accent: #0f766e;
+      --accent-2: #9a3412;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: #ffffff;
+    }
+    main {
+      width: 1180px;
+      margin: 0 auto;
+      padding: 44px 48px 52px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      gap: 32px;
+      align-items: flex-start;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+      line-height: 1.15;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 17px;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .meta {
+      min-width: 310px;
+      padding: 14px 16px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      min-height: 148px;
+      background: #fff;
+    }
+    .card strong {
+      display: block;
+      font-size: 30px;
+      line-height: 1;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .card .warning { color: var(--accent-2); }
+    .label {
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 8px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      padding: 11px 8px;
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      background: var(--panel);
+    }
+    code {
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 12px;
+      background: #eef4f1;
+      padding: 2px 5px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <section>
+        <h1>Agentic HR Compliance Copilot</h1>
+        <p>Arabic-first, source-grounded, audit-ready HR compliance workflow with PostgreSQL persistence, human approval, analytics, LLMOps metadata, and CI smoke tests.</p>
+      </section>
+      <aside class="meta">
+        <div><b>Generated:</b> 2026-05-06T12:38:01.268368+00:00</div>
+        <div><b>Base URL:</b> http://localhost:8001</div>
+        <div><b>Tenant:</b> demo-run-1778071081</div>
+      </aside>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <div class="label">Annual Leave</div>
+        <strong>low</strong>
+        <p>Status: <code>completed</code></p>
+        <p>Citations: 2</p>
+      </article>
+      <article class="card">
+        <div class="label">Termination Approval</div>
+        <strong class="warning">high</strong>
+        <p><code>approval_pending</code> to <code>approved</code></p>
+        <p>Human approval after decision: False</p>
+      </article>
+      <article class="card">
+        <div class="label">Golden Evaluation</div>
+        <strong>5/5</strong>
+        <p>Average score: 1.0</p>
+        <p>Active prompt: <code>arabic_hr_response_v1</code></p>
+      </article>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Audit Trail</h2>
+        <ul>
+          <li>3 audit events</li>
+          <li><code>case_analysis</code></li><li><code>human_approval_decision</code></li><li><code>feedback_recorded</code></li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Analytics</h2>
+        <ul>
+          <li>Total cases: 2</li>
+          <li>Feedback average: 5.0</li>
+          <li>Avg latency: 9.61 ms</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h2>Notifications</h2>
+        <ul>
+          <li>3 queued notifications</li>
+          <li><code>approval_decision_recorded</code></li><li><code>approval_requested</code></li><li><code>feedback_recorded</code></li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Scenario Table</h2>
+      <table>
+        <thead>
+          <tr><th>Scenario</th><th>Case ID</th><th>Key Signal</th><th>Governance Value</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Annual Leave</td>
+            <td><code>CASE-2026-AFC30BB0</code></td>
+            <td>Low-risk grounded answer with 2 citations</td>
+            <td>Source-grounded employee self-service</td>
+          </tr>
+          <tr>
+            <td>Termination Approval</td>
+            <td><code>CASE-2026-45F40266</code></td>
+            <td>Legal approval moves case to <code>approved</code></td>
+            <td>Human-in-the-loop control for risky HR actions</td>
+          </tr>
+          <tr>
+            <td>Feedback + Improve</td>
+            <td><code>CASE-2026-45F40266</code></td>
+            <td>Feedback count 1, average 5.0</td>
+            <td>Closed-loop quality signal</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

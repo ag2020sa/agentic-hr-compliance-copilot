@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agentic HR Compliance Copilot</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">HR</div>
+        <div>
+          <h1>Compliance Copilot</h1>
+          <p>Agentic HR workflow</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-item active" data-testid="nav-workspace" data-view="workspace">Workspace</button>
+        <button class="nav-item" data-testid="nav-audit" data-view="audit">Audit</button>
+        <button class="nav-item" data-testid="nav-ops" data-view="ops">Ops</button>
+      </nav>
+      <div class="connection-card">
+        <label for="apiBase">API</label>
+        <input id="apiBase" data-testid="api-base" value="http://localhost:8001">
+        <label for="tenantId">Tenant</label>
+        <input id="tenantId" data-testid="tenant-id" value="frontend-demo-company">
+        <button id="refreshBtn" data-testid="refresh" class="primary">Refresh</button>
+        <div id="healthStatus" data-testid="health-status" class="status-pill">checking</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Arabic-first HR compliance</p>
+          <h2>Case Operations Dashboard</h2>
+        </div>
+        <div class="actions">
+          <button id="runDemoBtn" data-testid="run-demo-flow" class="secondary">Run Demo Flow</button>
+          <button id="runEvalBtn" data-testid="run-eval" class="secondary">Run Eval</button>
+        </div>
+      </header>
+      <div id="appStatus" data-testid="app-status" class="app-status" hidden></div>
+
+      <section class="metrics-grid" id="metricsGrid">
+        <article class="metric"><span>Total Cases</span><strong id="metricTotalCases" data-testid="metric-total-cases">0</strong></article>
+        <article class="metric"><span>Approval Pending</span><strong id="metricPending" data-testid="metric-pending">0</strong></article>
+        <article class="metric"><span>Feedback</span><strong id="metricFeedback" data-testid="metric-feedback">0</strong></article>
+        <article class="metric"><span>Avg Latency</span><strong id="metricLatency">0 ms</strong></article>
+      </section>
+
+      <section class="view active" id="workspaceView">
+        <div class="workspace-grid">
+          <section class="panel intake-panel">
+            <div class="panel-header">
+              <h3>New Case</h3>
+              <span id="submitState" data-testid="submit-state" class="muted">ready</span>
+            </div>
+            <form id="caseForm" class="case-form">
+              <div class="form-row">
+                <label>User</label>
+                <input name="user_id" data-testid="user-id" value="frontend-hr-001">
+              </div>
+              <div class="form-row two">
+                <div>
+                  <label>Role</label>
+                  <select name="role" data-testid="role">
+                    <option value="employee">Employee</option>
+                    <option value="hr_specialist" selected>HR Specialist</option>
+                    <option value="manager">Manager</option>
+                    <option value="legal_reviewer">Legal Reviewer</option>
+                    <option value="compliance_officer">Compliance Officer</option>
+                  </select>
+                </div>
+                <div>
+                  <label>Employee ID</label>
+                  <input name="employee_id" data-testid="employee-id" value="E-1001">
+                </div>
+              </div>
+              <label>Case Text</label>
+              <textarea name="case_text" data-testid="case-text" rows="7">نحتاج إجراء إنهاء عقد لموظف بسبب مخالفة ونريد صياغة الرد.</textarea>
+              <div class="preset-row">
+                <button type="button" class="ghost preset" data-preset="leave">Annual Leave</button>
+                <button type="button" class="ghost preset" data-preset="termination">Termination</button>
+                <button type="button" class="ghost preset" data-preset="unsupported">Unsupported</button>
+              </div>
+              <button class="primary" data-testid="analyze-case" type="submit">Analyze Case</button>
+            </form>
+          </section>
+
+          <section class="panel cases-panel">
+            <div class="panel-header">
+              <h3>Cases</h3>
+              <span id="caseCount" data-testid="case-count" class="muted">0 cases</span>
+            </div>
+            <div id="caseList" data-testid="case-list" class="case-list"></div>
+          </section>
+
+          <section class="panel detail-panel">
+            <div class="panel-header">
+              <h3>Case Detail</h3>
+              <span id="selectedCaseStatus" data-testid="selected-case-status" class="status-pill">none</span>
+            </div>
+            <div id="caseDetail" data-testid="case-detail" class="detail-empty">Select or create a case.</div>
+          </section>
+        </div>
+      </section>
+
+      <section class="view" id="auditView">
+        <div class="audit-grid">
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Audit Trail</h3>
+              <span id="auditCount" data-testid="audit-count" class="muted">0 events</span>
+            </div>
+            <div id="auditTrail" data-testid="audit-trail" class="timeline"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-header">
+              <h3>Notifications</h3>
+              <span id="notificationCount" data-testid="notification-count" class="muted">0 queued</span>
+            </div>
+            <div id="notificationList" class="notification-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="view" id="opsView">
+        <div class="ops-grid">
+          <section class="panel">
+            <div class="panel-header"><h3>Analytics</h3></div>
+            <pre id="analyticsJson" class="json-box">{}</pre>
+          </section>
+          <section class="panel">
+            <div class="panel-header"><h3>Documents</h3></div>
+            <div id="documentsList" class="resource-list"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-header"><h3>Prompt Registry</h3></div>
+            <div id="promptsList" class="resource-list"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-header"><h3>Evaluation</h3></div>
+            <pre id="evalJson" class="json-box">Run eval</pre>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+NAME                  IMAGE                               COMMAND                  SERVICE    CREATED          STATUS                 PORTS
+agentic_hr_api        01-agentichrcompliancecopilot-api   "uvicorn app.main:ap…"   api        12 seconds ago   Up 10 seconds          0.0.0.0:8001->8000/tcp, [::]:8001->8000/tcp
+agentic_hr_postgres   postgres:16-alpine                  "docker-entrypoint.s…"   postgres   2 hours ago      Up 2 hours (healthy)   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp
+agentic_hr_qdrant     qdrant/qdrant:v1.9.2                "./entrypoint.sh"        qdrant     2 hours ago      Up 2 hours             0.0.0.0:6335->6333/tcp, [::]:6335->6333/tcp, 0.0.0.0:6336->6334/tcp, [::]:6336->6334/tcp
+agentic_hr_redis      redis:7-alpine                      "docker-entrypoint.s…"   redis      2 hours ago      Up 2 hours             0.0.0.0:6380->6379/tcp, [::]:6380->6379/tcp

@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Agentic HR Compliance Copilot - Portfolio Slides</title>
+  <style>
+    :root {
+      --ink: #16201c;
+      --muted: #61706a;
+      --line: #d9e2dd;
+      --panel: #f7faf8;
+      --accent: #0f766e;
+      --warn: #9a3412;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: #eef4f1;
+    }
+    .slide {
+      width: 1280px;
+      height: 720px;
+      margin: 32px auto;
+      padding: 48px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      page-break-after: always;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 48px;
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 0 0 22px;
+      font-size: 34px;
+      letter-spacing: 0;
+    }
+    p {
+      font-size: 21px;
+      line-height: 1.55;
+      color: var(--muted);
+      max-width: 880px;
+    }
+    .kicker {
+      color: var(--accent);
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      background: var(--panel);
+      min-height: 160px;
+    }
+    .card strong {
+      display: block;
+      font-size: 32px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .card span {
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.45;
+    }
+    img {
+      max-width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      display: block;
+      background: #fff;
+    }
+    .full-img {
+      max-height: 540px;
+      margin: 0 auto;
+    }
+    ul {
+      margin: 24px 0 0;
+      padding-left: 24px;
+      font-size: 23px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    code {
+      background: #eef4f1;
+      padding: 3px 7px;
+      border-radius: 4px;
+      color: var(--ink);
+    }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <div class="kicker">Portfolio Project</div>
+    <h1>Agentic HR Compliance Copilot</h1>
+    <p>Arabic-first secure multi-agent workflow for Saudi HR policy and labor-law compliance. Built for source grounding, approvals, auditability, and repeatable engineering verification.</p>
+    <div class="grid">
+      <div class="card"><strong>FastAPI</strong><span>Agentic backend with structured workflow state.</span></div>
+      <div class="card"><strong>PostgreSQL</strong><span>Durable case, audit, and notification storage.</span></div>
+      <div class="card"><strong>CI/CD</strong><span>Tests, compile checks, golden eval, Docker smoke.</span></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Architecture</div>
+    <h2>Governed Workflow, Not A Chatbot</h2>
+    <ul>
+      <li>Classify HR cases and resolve source scope.</li>
+      <li>Retrieve law/policy evidence with citations.</li>
+      <li>Call HRIS, payroll, approval, and notification tools.</li>
+      <li>Escalate high-risk actions to human approval.</li>
+      <li>Record audit events, feedback, analytics, and usage metrics.</li>
+    </ul>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Demo Output</div>
+    <h2>End-To-End Demo Summary</h2>
+    <img class="full-img" src="../demo_artifacts/screenshots/demo_report.png" alt="Demo report screenshot">
+  </section>
+
+  <section class="slide">
+    <div class="kicker">API Surface</div>
+    <h2>FastAPI Workflow Endpoints</h2>
+    <img class="full-img" src="../demo_artifacts/screenshots/swagger_docs.png" alt="Swagger docs screenshot">
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Governance</div>
+    <h2>Enterprise Controls</h2>
+    <div class="grid">
+      <div class="card"><strong>RBAC</strong><span>Role-aware access checks and approval permissions.</span></div>
+      <div class="card"><strong>Tenant Isolation</strong><span>Case reads, approvals, audits, feedback, and analytics scoped by tenant.</span></div>
+      <div class="card"><strong>Audit Trail</strong><span>Every analysis, approval, denial, and feedback record is traceable.</span></div>
+      <div class="card"><strong>Citations</strong><span>Answers require supporting policy/law sources.</span></div>
+      <div class="card"><strong>LLMOps</strong><span>Prompt metadata, latency, tool count, and citation count tracked.</span></div>
+      <div class="card"><strong>Evaluation</strong><span>Golden cases verify core behavior before delivery.</span></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">Close</div>
+    <h2>Portfolio-Ready Engineering Artifact</h2>
+    <p>Run <code>make final-check</code> to verify tests, compile checks, golden evaluation, demo artifacts, and screenshots. The result is a reviewable, auditable, Arabic-first enterprise AI agent demo.</p>
+  </section>
+</body>
+</html>

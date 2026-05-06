@@ -1,0 +1,481 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F5FAFF"/></linearGradient>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1464E9"/></marker>
+<marker id="arrow_teal" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0A8F9E"/></marker>
+<marker id="arrow_purple" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6B3FE8"/></marker>
+</defs>
+<rect width="2560" height="1440" fill="url(#bg)"/>
+
+<path d="M 114 34 C 74 46, 72 46, 72 46 L 72 102 C 72 144, 114 167, 114 167 C 114 167, 156 144, 156 102 L 156 46 C 156 46, 154 46, 114 34 Z" fill="#E7FAFB" stroke="#0A8F9E" stroke-width="4"/>
+<line x1="114" y1="64" x2="114" y2="128" stroke="#087985" stroke-width="4"/><line x1="91" y1="84" x2="137" y2="84" stroke="#087985" stroke-width="4"/><path d="M 82 111 Q 93 122 105 111" fill="none" stroke="#087985" stroke-width="3"/><path d="M 124 111 Q 136 122 148 111" fill="none" stroke="#087985" stroke-width="3"/><line x1="97" y1="132" x2="131" y2="132" stroke="#087985" stroke-width="4"/>
+<text x="175" y="72" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="55" font-weight="850" text-anchor="start" opacity="1">Agentic HR Compliance Copilot</text>
+<text x="176" y="114" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="25" font-weight="520" text-anchor="start" opacity="1">Arabic-first secure multi-agent platform for Saudi labor law, HR policy, and workflow automation</text>
+<text x="2500" y="72" fill="#0F3AA6" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="22" font-weight="800" text-anchor="end" opacity="1">Advanced Architecture Blueprint</text>
+<text x="2500" y="105" fill="#64748B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="end" opacity="1">Portfolio-ready • v2 • 2026</text>
+<rect x="176" y="136" width="80" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#0F9D68" stroke-width="1.3" opacity="1"/>
+<text x="196" y="161" fill="#0F9D68" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">R</text>
+<text x="212" y="161" fill="#0F9D68" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">RAG</text>
+<rect x="276" y="136" width="110" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#6B3FE8" stroke-width="1.3" opacity="1"/>
+<text x="296" y="161" fill="#6B3FE8" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">A</text>
+<text x="312" y="161" fill="#6B3FE8" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Agents</text>
+<rect x="406" y="136" width="140" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#1464E9" stroke-width="1.3" opacity="1"/>
+<text x="426" y="161" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">C</text>
+<text x="442" y="161" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Citations</text>
+<rect x="566" y="136" width="220" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#0A8F9E" stroke-width="1.3" opacity="1"/>
+<text x="586" y="161" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">H</text>
+<text x="602" y="161" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Human-in-the-loop</text>
+<rect x="806" y="136" width="160" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#0F3AA6" stroke-width="1.3" opacity="1"/>
+<text x="826" y="161" fill="#0F3AA6" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">✓</text>
+<text x="842" y="161" fill="#0F3AA6" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Audit-ready</text>
+<rect x="986" y="136" width="170" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#4E2BC2" stroke-width="1.3" opacity="1"/>
+<text x="1006" y="161" fill="#4E2BC2" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">T</text>
+<text x="1022" y="161" fill="#4E2BC2" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Multi-tenant</text>
+<rect x="1176" y="136" width="170" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#0A8F9E" stroke-width="1.3" opacity="1"/>
+<text x="1196" y="161" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">TC</text>
+<text x="1212" y="161" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Tool-calling</text>
+<rect x="1366" y="136" width="110" height="38" rx="19" ry="19" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.3" opacity="1"/>
+<text x="1386" y="161" fill="#F59E0B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14" font-weight="800" text-anchor="middle" opacity="1">O</text>
+<text x="1402" y="161" fill="#F59E0B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">LLMOps</text>
+<rect x="54" y="205" width="340" height="720" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="54" y="205" width="340" height="42" rx="18" ry="18" fill="#1464E9"/>
+<rect x="54" y="229" width="340" height="18" fill="#1464E9"/>
+<text x="224.0" y="233" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">USERS &amp; CHANNELS</text>
+<text x="78" y="279" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="start" opacity="1">Personas</text>
+<rect x="74" y="297" width="300" height="55" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="74" y="297" width="7" height="55" rx="14" ry="14" fill="#0F9D68"/>
+<circle cx="102" cy="324.5" r="17" fill="#0F9D68" opacity="0.12" stroke="#0F9D68" stroke-width="1"/>
+<text x="102" y="329.5" fill="#0F9D68" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">E</text>
+<text x="126" y="329.77" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="800" text-anchor="start" opacity="1">Employee</text>
+<rect x="74" y="363" width="300" height="55" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="74" y="363" width="7" height="55" rx="14" ry="14" fill="#1464E9"/>
+<circle cx="102" cy="390.5" r="17" fill="#1464E9" opacity="0.12" stroke="#1464E9" stroke-width="1"/>
+<text x="102" y="395.5" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">HR</text>
+<text x="126" y="395.77" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="800" text-anchor="start" opacity="1">HR Specialist</text>
+<rect x="74" y="429" width="300" height="55" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="74" y="429" width="7" height="55" rx="14" ry="14" fill="#6B3FE8"/>
+<circle cx="102" cy="456.5" r="17" fill="#6B3FE8" opacity="0.12" stroke="#6B3FE8" stroke-width="1"/>
+<text x="102" y="461.5" fill="#6B3FE8" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">M</text>
+<text x="126" y="461.77" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="800" text-anchor="start" opacity="1">Manager</text>
+<rect x="74" y="495" width="300" height="55" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="74" y="495" width="7" height="55" rx="14" ry="14" fill="#0A8F9E"/>
+<circle cx="102" cy="522.5" r="17" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="102" y="527.5" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">C</text>
+<text x="126" y="527.77" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="800" text-anchor="start" opacity="1">Compliance Officer</text>
+<rect x="74" y="561" width="300" height="55" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="74" y="561" width="7" height="55" rx="14" ry="14" fill="#F59E0B"/>
+<circle cx="102" cy="588.5" r="17" fill="#F59E0B" opacity="0.12" stroke="#F59E0B" stroke-width="1"/>
+<text x="102" y="593.5" fill="#F59E0B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">L</text>
+<text x="126" y="593.77" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="800" text-anchor="start" opacity="1">Legal Reviewer</text>
+<text x="78" y="637" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="start" opacity="1">Channels</text>
+<rect x="74" y="655" width="300" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="97" cy="679.0" r="14" fill="#1464E9" opacity="0.12" stroke="#1464E9" stroke-width="1"/>
+<text x="97" y="684.0" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">W</text>
+<text x="117" y="683.32" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" opacity="1">Web Portal</text>
+<rect x="74" y="713" width="300" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="97" cy="737.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="97" y="742.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">D</text>
+<text x="117" y="741.32" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" opacity="1">Admin Dashboard</text>
+<rect x="74" y="771" width="300" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="97" cy="795.0" r="14" fill="#6B3FE8" opacity="0.12" stroke="#6B3FE8" stroke-width="1"/>
+<text x="97" y="800.0" fill="#6B3FE8" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">AR</text>
+<text x="117" y="799.32" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" opacity="1">Arabic Chat Interface</text>
+<rect x="74" y="829" width="300" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="97" cy="853.0" r="14" fill="#0F3AA6" opacity="0.12" stroke="#0F3AA6" stroke-width="1"/>
+<text x="97" y="858.0" fill="#0F3AA6" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">{}</text>
+<text x="117" y="857.32" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" opacity="1">REST API Access</text>
+<rect x="74" y="887" width="300" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="97" cy="911.0" r="14" fill="#F59E0B" opacity="0.12" stroke="#F59E0B" stroke-width="1"/>
+<text x="97" y="916.0" fill="#F59E0B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">!</text>
+<text x="117" y="915.32" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="700" text-anchor="start" opacity="1">Notifications</text>
+<rect x="405" y="205" width="1350" height="450" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="405" y="205" width="1350" height="42" rx="18" ry="18" fill="#0F3AA6"/>
+<rect x="405" y="229" width="1350" height="18" fill="#0F3AA6"/>
+<text x="1080.0" y="233" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">AGENTIC WORKFLOW ORCHESTRATOR</text>
+<rect x="430" y="279" width="203.33333333333334" height="72" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="430" y="279" width="7" height="72" rx="14" ry="14" fill="#1464E9"/>
+<text x="448" y="303.03499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Identity &amp; Session</text>
+<text x="448" y="320.635" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Context</text>
+<text x="448" y="345.23499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">RBAC + tenant</text>
+<line x1="636.3333333333334" y1="315.0" x2="646.3333333333334" y2="315.0" stroke="#1464E9" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="649.3333333333334" y="279" width="203.33333333333334" height="72" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="649.3333333333334" y="279" width="7" height="72" rx="14" ry="14" fill="#1464E9"/>
+<text x="667.3333333333334" y="303.03499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Intent / Case</text>
+<text x="667.3333333333334" y="320.635" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Classifier</text>
+<text x="667.3333333333334" y="345.23499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">leave, EOSB, complaint</text>
+<line x1="855.6666666666667" y1="315.0" x2="865.6666666666667" y2="315.0" stroke="#1464E9" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="868.6666666666667" y="279" width="203.33333333333334" height="72" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="868.6666666666667" y="279" width="7" height="72" rx="14" ry="14" fill="#1464E9"/>
+<text x="886.6666666666667" y="303.03499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Policy Scope</text>
+<text x="886.6666666666667" y="320.635" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Resolver</text>
+<text x="886.6666666666667" y="345.23499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">law + internal policy</text>
+<line x1="1075.0" y1="315.0" x2="1085.0" y2="315.0" stroke="#1464E9" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1088.0" y="279" width="203.33333333333334" height="72" rx="14" ry="14" fill="#EAF2FF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1088.0" y="279" width="7" height="72" rx="14" ry="14" fill="#6B3FE8"/>
+<text x="1106.0" y="303.03499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Planner /</text>
+<text x="1106.0" y="320.635" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Orchestrator</text>
+<text x="1106.0" y="345.23499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">stateful task plan</text>
+<line x1="1294.3333333333333" y1="315.0" x2="1304.3333333333333" y2="315.0" stroke="#1464E9" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1307.3333333333333" y="279" width="203.33333333333334" height="72" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1307.3333333333333" y="279" width="7" height="72" rx="14" ry="14" fill="#1464E9"/>
+<text x="1325.3333333333333" y="303.03499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Workflow State</text>
+<text x="1325.3333333333333" y="320.635" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Store</text>
+<text x="1325.3333333333333" y="345.23499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">case state + memory</text>
+<line x1="1513.6666666666665" y1="315.0" x2="1523.6666666666665" y2="315.0" stroke="#1464E9" stroke-width="2.3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1526.6666666666665" y="279" width="203.33333333333334" height="72" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1526.6666666666665" y="279" width="7" height="72" rx="14" ry="14" fill="#1464E9"/>
+<text x="1544.6666666666665" y="311.835" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Response Composer</text>
+<text x="1544.6666666666665" y="336.435" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">answer + actions</text>
+<line x1="457" y1="397" x2="1703" y2="397" stroke="#6B3FE8" stroke-width="2.2" stroke-dasharray="7,6"/>
+<line x1="1189.6666666666667" y1="355" x2="1189.6666666666667" y2="393" stroke="#6B3FE8" stroke-width="2.2" fill="none" marker-end="url(#arrow_purple)" stroke-dasharray="7,6"/>
+<rect x="430" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="430" y="415" width="7" height="105" rx="14" ry="14" fill="#1464E9"/>
+<circle cx="458" cy="467.5" r="17" fill="#1464E9" opacity="0.12" stroke="#1464E9" stroke-width="1"/>
+<text x="458" y="472.5" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">IN</text>
+<text x="482" y="464.335" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Intake Agent</text>
+<text x="482" y="488.935" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">capture facts</text>
+<line x1="516.8571428571429" y1="398" x2="516.8571428571429" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="617.7142857142858" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="617.7142857142858" y="415" width="7" height="105" rx="14" ry="14" fill="#0A8F9E"/>
+<circle cx="645.7142857142858" cy="467.5" r="17" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="645.7142857142858" y="472.5" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">RE</text>
+<text x="669.7142857142858" y="455.53499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Retrieval</text>
+<text x="669.7142857142858" y="473.135" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Agent</text>
+<text x="669.7142857142858" y="497.73499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">hybrid RAG</text>
+<line x1="704.5714285714287" y1="398" x2="704.5714285714287" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="805.4285714285716" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="805.4285714285716" y="415" width="7" height="105" rx="14" ry="14" fill="#6B3FE8"/>
+<circle cx="833.4285714285716" cy="467.5" r="17" fill="#6B3FE8" opacity="0.12" stroke="#6B3FE8" stroke-width="1"/>
+<text x="833.4285714285716" y="472.5" fill="#6B3FE8" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">PR</text>
+<text x="857.4285714285716" y="446.735" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Policy</text>
+<text x="857.4285714285716" y="464.33500000000004" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Reasoning</text>
+<text x="857.4285714285716" y="481.935" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Agent</text>
+<text x="857.4285714285716" y="506.535" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">compare rules</text>
+<line x1="892.2857142857144" y1="398" x2="892.2857142857144" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="993.1428571428573" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="993.1428571428573" y="415" width="7" height="105" rx="14" ry="14" fill="#F59E0B"/>
+<circle cx="1021.1428571428573" cy="467.5" r="17" fill="#F59E0B" opacity="0.12" stroke="#F59E0B" stroke-width="1"/>
+<text x="1021.1428571428573" y="472.5" fill="#F59E0B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">CAL</text>
+<text x="1045.1428571428573" y="455.53499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Leave &amp; EOSB</text>
+<text x="1045.1428571428573" y="473.135" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Calculator</text>
+<text x="1045.1428571428573" y="497.73499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">compute</text>
+<text x="1045.1428571428573" y="512.685" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">entitlements</text>
+<line x1="1080.0000000000002" y1="398" x2="1080.0000000000002" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="1180.8571428571431" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1180.8571428571431" y="415" width="7" height="105" rx="14" ry="14" fill="#1464E9"/>
+<circle cx="1208.8571428571431" cy="467.5" r="17" fill="#1464E9" opacity="0.12" stroke="#1464E9" stroke-width="1"/>
+<text x="1208.8571428571431" y="472.5" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">DR</text>
+<text x="1232.8571428571431" y="455.53499999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Drafting</text>
+<text x="1232.8571428571431" y="473.135" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Agent</text>
+<text x="1232.8571428571431" y="497.73499999999996" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">memo/email</text>
+<line x1="1267.714285714286" y1="398" x2="1267.714285714286" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="1368.571428571429" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1368.571428571429" y="415" width="7" height="105" rx="14" ry="14" fill="#E23B3B"/>
+<circle cx="1396.571428571429" cy="467.5" r="17" fill="#E23B3B" opacity="0.12" stroke="#E23B3B" stroke-width="1"/>
+<text x="1396.571428571429" y="472.5" fill="#E23B3B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">RK</text>
+<text x="1420.571428571429" y="446.735" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Risk &amp;</text>
+<text x="1420.571428571429" y="464.33500000000004" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Escalation</text>
+<text x="1420.571428571429" y="481.935" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Agent</text>
+<text x="1420.571428571429" y="506.535" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">flag ambiguity</text>
+<line x1="1455.4285714285718" y1="398" x2="1455.4285714285718" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="1556.2857142857147" y="415" width="173.71428571428572" height="105" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1556.2857142857147" y="415" width="7" height="105" rx="14" ry="14" fill="#0F9D68"/>
+<circle cx="1584.2857142857147" cy="467.5" r="17" fill="#0F9D68" opacity="0.12" stroke="#0F9D68" stroke-width="1"/>
+<text x="1584.2857142857147" y="472.5" fill="#0F9D68" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">AU</text>
+<text x="1608.2857142857147" y="464.335" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Audit Agent</text>
+<text x="1608.2857142857147" y="488.935" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="500" text-anchor="start" opacity="1">event trail</text>
+<line x1="1643.1428571428576" y1="398" x2="1643.1428571428576" y2="411" stroke="#6B3FE8" stroke-width="2.1" fill="none" marker-end="url(#arrow_purple)"/>
+<rect x="430" y="555" width="1300" height="50" rx="12" ry="12" fill="#F8FAFF" stroke="#CBDAF2" stroke-width="1" opacity="1"/>
+<text x="450" y="586" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="18" font-weight="700" text-anchor="start" opacity="1">Decision logic: source-grounded answers only • policy conflict detection • human approval for high-risk actions • case-level audit_event_id</text>
+<line x1="382" y1="545" x2="413" y2="545" stroke="#1464E9" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<rect x="1785" y="205" width="345" height="465" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="1785" y="205" width="345" height="42" rx="18" ry="18" fill="#0A8F9E"/>
+<rect x="1785" y="229" width="345" height="18" fill="#0A8F9E"/>
+<text x="1957.5" y="233" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">ENTERPRISE TOOLS</text>
+<rect x="1803" y="267" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="291.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="296.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">HR</text>
+<text x="1846" y="295.185" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">HRIS / Employee Data</text>
+<rect x="1803" y="326" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="350.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="355.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">$</text>
+<text x="1846" y="345.65999999999997" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Payroll / Leave</text>
+<text x="1846" y="362.71" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Balance</text>
+<rect x="1803" y="385" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="409.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="414.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">CM</text>
+<text x="1846" y="413.185" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Case Management</text>
+<rect x="1803" y="444" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="468.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="473.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">DOC</text>
+<text x="1846" y="472.185" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Document Management</text>
+<rect x="1803" y="503" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="527.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="532.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">@</text>
+<text x="1846" y="531.1850000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Email / Notifications</text>
+<rect x="1803" y="562" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="586.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="591.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">OK</text>
+<text x="1846" y="590.1850000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Approval Workflow</text>
+<rect x="1803" y="621" width="309" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<circle cx="1826" cy="645.0" r="14" fill="#0A8F9E" opacity="0.12" stroke="#0A8F9E" stroke-width="1"/>
+<text x="1826" y="650.0" fill="#0A8F9E" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="800" text-anchor="middle" opacity="1">BI</text>
+<text x="1846" y="649.1850000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" text-anchor="start" opacity="1">Analytics / BI</text>
+<line x1="1767" y1="290" x2="1767" y2="645" stroke="#0A8F9E" stroke-width="2.2"/>
+<line x1="1767" y1="291" x2="1773" y2="291" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<line x1="1767" y1="350" x2="1773" y2="350" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<line x1="1767" y1="409" x2="1773" y2="409" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<line x1="1767" y1="468" x2="1773" y2="468" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<line x1="1767" y1="527" x2="1773" y2="527" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<line x1="1767" y1="586" x2="1773" y2="586" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<line x1="1767" y1="645" x2="1773" y2="645" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)"/>
+<rect x="2150" y="205" width="345" height="465" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="2150" y="205" width="345" height="42" rx="18" ry="18" fill="#6B3FE8"/>
+<rect x="2150" y="229" width="345" height="18" fill="#6B3FE8"/>
+<text x="2322.5" y="233" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">OUTPUTS</text>
+<rect x="2168" y="267" width="309" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2168" y="267" width="7" height="48" rx="14" ry="14" fill="#0F9D68"/>
+<circle cx="2196" cy="291.0" r="17" fill="#0F9D68" opacity="0.12" stroke="#0F9D68" stroke-width="1"/>
+<text x="2196" y="296.0" fill="#0F9D68" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">✓</text>
+<text x="2220" y="279.9" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">Grounded answer with</text>
+<text x="2220" y="296.4" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">citations</text>
+<text x="2220" y="319.9" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">[1] [2] [3]</text>
+<rect x="2168" y="326" width="309" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2168" y="326" width="7" height="48" rx="14" ry="14" fill="#1464E9"/>
+<circle cx="2196" cy="350.0" r="17" fill="#1464E9" opacity="0.12" stroke="#1464E9" stroke-width="1"/>
+<text x="2196" y="355.0" fill="#1464E9" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">→</text>
+<text x="2220" y="347.15" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">Recommended action</text>
+<text x="2220" y="370.65" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">approve / ask / escalate</text>
+<rect x="2168" y="385" width="309" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2168" y="385" width="7" height="48" rx="14" ry="14" fill="#6B3FE8"/>
+<circle cx="2196" cy="409.0" r="17" fill="#6B3FE8" opacity="0.12" stroke="#6B3FE8" stroke-width="1"/>
+<text x="2196" y="414.0" fill="#6B3FE8" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">✎</text>
+<text x="2220" y="406.15" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">Draft email / memo</text>
+<text x="2220" y="429.65" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">Arabic business tone</text>
+<rect x="2168" y="444" width="309" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2168" y="444" width="7" height="48" rx="14" ry="14" fill="#F59E0B"/>
+<circle cx="2196" cy="468.0" r="17" fill="#F59E0B" opacity="0.12" stroke="#F59E0B" stroke-width="1"/>
+<text x="2196" y="473.0" fill="#F59E0B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">#</text>
+<text x="2220" y="465.15" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">Calculation result</text>
+<text x="2220" y="488.65" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">leave / EOSB / salary</text>
+<rect x="2168" y="503" width="309" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2168" y="503" width="7" height="48" rx="14" ry="14" fill="#E23B3B"/>
+<circle cx="2196" cy="527.0" r="17" fill="#E23B3B" opacity="0.12" stroke="#E23B3B" stroke-width="1"/>
+<text x="2196" y="532.0" fill="#E23B3B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">!</text>
+<text x="2220" y="515.9" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">Risk flag /</text>
+<text x="2220" y="532.4" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">escalation</text>
+<text x="2220" y="555.9" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">policy conflict found</text>
+<rect x="2168" y="562" width="309" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2168" y="562" width="7" height="48" rx="14" ry="14" fill="#0F3AA6"/>
+<circle cx="2196" cy="586.0" r="17" fill="#0F3AA6" opacity="0.12" stroke="#0F3AA6" stroke-width="1"/>
+<text x="2196" y="591.0" fill="#0F3AA6" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="800" text-anchor="middle" opacity="1">ID</text>
+<text x="2220" y="583.15" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="800" text-anchor="start" opacity="1">Audit package</text>
+<text x="2220" y="606.65" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">EVT-2026-00012345</text>
+<line x1="2140" y1="485" x2="2136" y2="485" stroke="#0A8F9E" stroke-width="2.2" fill="none" marker-end="url(#arrow_teal)" stroke-dasharray="7,6"/>
+<rect x="1785" y="695" width="710" height="180" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="1785" y="695" width="710" height="42" rx="18" ry="18" fill="#F59E0B"/>
+<rect x="1785" y="719" width="710" height="18" fill="#F59E0B"/>
+<text x="2140.0" y="723" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">HUMAN APPROVAL &amp; RISK LADDER</text>
+<rect x="1805.0" y="753" width="163.75" height="92" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1805.0" y="753" width="7" height="92" rx="14" ry="14" fill="#0F9D68"/>
+<text x="1823.0" y="796.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Low risk</text>
+<text x="1823.0" y="821.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">auto-answer +</text>
+<text x="1823.0" y="834.86" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">citations</text>
+<rect x="1972.5" y="753" width="163.75" height="92" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1972.5" y="753" width="7" height="92" rx="14" ry="14" fill="#F59E0B"/>
+<text x="1990.5" y="796.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Medium</text>
+<text x="1990.5" y="821.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">HR review required</text>
+<rect x="2140.0" y="753" width="163.75" height="92" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2140.0" y="753" width="7" height="92" rx="14" ry="14" fill="#E23B3B"/>
+<text x="2158.0" y="796.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">High</text>
+<text x="2158.0" y="821.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">legal/compliance</text>
+<text x="2158.0" y="834.86" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">approval</text>
+<rect x="2307.5" y="753" width="163.75" height="92" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2307.5" y="753" width="7" height="92" rx="14" ry="14" fill="#6B3FE8"/>
+<text x="2325.5" y="796.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Critical</text>
+<text x="2325.5" y="821.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">escalate + lock</text>
+<text x="2325.5" y="834.86" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">action</text>
+<rect x="405" y="685" width="1350" height="245" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="405" y="685" width="1350" height="42" rx="18" ry="18" fill="#087985"/>
+<rect x="405" y="709" width="1350" height="18" fill="#087985"/>
+<text x="1080.0" y="713" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">KNOWLEDGE &amp; DATA LAYER</text>
+<text x="430" y="755" fill="#087985" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="850" text-anchor="start" opacity="1">Ingestion &amp; Retrieval Pipeline</text>
+<text x="1125" y="755" fill="#087985" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="17" font-weight="850" text-anchor="start" opacity="1">Datastores &amp; Services</text>
+<rect x="430" y="777" width="96" height="74" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="444" y="810.22" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Saudi Labor</text>
+<text x="444" y="825.07" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Law</text>
+<line x1="528" y1="814" x2="528" y2="814" stroke="#0A8F9E" stroke-width="1.8" fill="none" marker-end="url(#arrow_teal)"/>
+<rect x="538" y="777" width="96" height="74" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="552" y="810.22" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">HR Policies</text>
+<text x="552" y="825.07" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">internal</text>
+<line x1="636" y1="814" x2="636" y2="814" stroke="#0A8F9E" stroke-width="1.8" fill="none" marker-end="url(#arrow_teal)"/>
+<rect x="646" y="777" width="96" height="74" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="660" y="810.22" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Contracts</text>
+<text x="660" y="825.07" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">terms</text>
+<line x1="744" y1="814" x2="744" y2="814" stroke="#0A8F9E" stroke-width="1.8" fill="none" marker-end="url(#arrow_teal)"/>
+<rect x="754" y="777" width="96" height="74" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="768" y="810.22" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">SOPs / FAQs</text>
+<text x="768" y="825.07" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">docs</text>
+<line x1="852" y1="814" x2="852" y2="814" stroke="#0A8F9E" stroke-width="1.8" fill="none" marker-end="url(#arrow_teal)"/>
+<rect x="862" y="777" width="96" height="74" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="876" y="810.22" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Parser +</text>
+<text x="876" y="825.07" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Chunker</text>
+<line x1="960" y1="814" x2="960" y2="814" stroke="#1464E9" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<rect x="970" y="777" width="96" height="74" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="984" y="810.22" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Embeddings +</text>
+<text x="984" y="825.07" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" opacity="1">Reranker</text>
+<rect x="1125" y="777" width="135" height="74" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1125" y="777" width="7" height="74" rx="14" ry="14" fill="#1464E9"/>
+<text x="1143" y="811.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Qdrant</text>
+<text x="1143" y="836.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">Vector DB</text>
+<rect x="1273" y="777" width="135" height="74" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1273" y="777" width="7" height="74" rx="14" ry="14" fill="#0A8F9E"/>
+<text x="1291" y="811.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">PostgreSQL</text>
+<text x="1291" y="836.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">metadata / cases</text>
+<rect x="1421" y="777" width="135" height="74" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1421" y="777" width="7" height="74" rx="14" ry="14" fill="#E23B3B"/>
+<text x="1439" y="811.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Redis</text>
+<text x="1439" y="836.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">session cache</text>
+<rect x="1569" y="777" width="135" height="74" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1569" y="777" width="7" height="74" rx="14" ry="14" fill="#F59E0B"/>
+<text x="1587" y="811.46" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="800" text-anchor="start" opacity="1">Object Storage</text>
+<text x="1587" y="836.0600000000001" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="12" font-weight="500" text-anchor="start" opacity="1">documents</text>
+<line x1="704.5714285714287" y1="525" x2="704.5714285714287" y2="673" stroke="#0A8F9E" stroke-width="2.1" fill="none" marker-end="url(#arrow_teal)" stroke-dasharray="6,5"/>
+<line x1="892.2857142857144" y1="525" x2="892.2857142857144" y2="673" stroke="#0A8F9E" stroke-width="2.1" fill="none" marker-end="url(#arrow_teal)" stroke-dasharray="6,5"/>
+<line x1="1080.0000000000002" y1="525" x2="1080.0000000000002" y2="673" stroke="#0A8F9E" stroke-width="2.1" fill="none" marker-end="url(#arrow_teal)" stroke-dasharray="6,5"/>
+<rect x="54" y="960" width="805" height="200" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="54" y="960" width="805" height="42" rx="18" ry="18" fill="#1464E9"/>
+<rect x="54" y="984" width="805" height="18" fill="#1464E9"/>
+<text x="456.5" y="988" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">SECURITY, GOVERNANCE &amp; TRUST</text>
+<rect x="72" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="86" y="1049.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">SSO / RBAC</text>
+<rect x="257" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="271" y="1049.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Tenant isolation</text>
+<rect x="442" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="456" y="1049.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">PII redaction</text>
+<rect x="627" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="641" y="1041.94" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Prompt injection</text>
+<text x="641" y="1057.89" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">defense</text>
+<rect x="72" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="86" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Citation enforcement</text>
+<rect x="257" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="271" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Audit retention</text>
+<rect x="442" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="456" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Policy versioning</text>
+<rect x="627" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="641" y="1103.94" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">PDPL/NCA-aware</text>
+<text x="641" y="1119.89" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">controls</text>
+<rect x="890" y="960" width="805" height="200" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="890" y="960" width="805" height="42" rx="18" ry="18" fill="#6B3FE8"/>
+<rect x="890" y="984" width="805" height="18" fill="#6B3FE8"/>
+<text x="1292.5" y="988" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">LLMOPS &amp; OBSERVABILITY</text>
+<rect x="908" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="922" y="1041.94" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Tool gateway / MCP-</text>
+<text x="922" y="1057.89" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">ready</text>
+<rect x="1093" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="1107" y="1049.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Prompt registry</text>
+<rect x="1278" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="1292" y="1049.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Tracing</text>
+<rect x="1463" y="1022" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="1477" y="1049.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Evaluation suite</text>
+<rect x="908" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="922" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Latency / cost</text>
+<rect x="1093" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="1107" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Feedback loop</text>
+<rect x="1278" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="1292" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">CI/CD</text>
+<rect x="1463" y="1084" width="170" height="48" rx="12" ry="12" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.1" opacity="1"/>
+<text x="1477" y="1111.9150000000002" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" opacity="1">Docker / Kubernetes</text>
+<rect x="1725" y="960" width="770" height="200" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="1725" y="960" width="770" height="42" rx="18" ry="18" fill="#0F9D68"/>
+<rect x="1725" y="984" width="770" height="18" fill="#0F9D68"/>
+<text x="2110.0" y="988" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">PORTFOLIO READINESS CHECKLIST</text>
+<rect x="1743" y="1022" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1743" y="1022" width="7" height="48" rx="14" ry="14" fill="#0F9D68"/>
+<text x="1761" y="1043.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">Demo video</text>
+<text x="1761" y="1066.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">2–3 min</text>
+<rect x="1921" y="1022" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1921" y="1022" width="7" height="48" rx="14" ry="14" fill="#0F9D68"/>
+<text x="1939" y="1043.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">README</text>
+<text x="1939" y="1066.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">architecture + setup</text>
+<rect x="2099" y="1022" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2099" y="1022" width="7" height="48" rx="14" ry="14" fill="#0F9D68"/>
+<text x="2117" y="1043.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">Metrics</text>
+<text x="2117" y="1066.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">retrieval / latency</text>
+<rect x="2277" y="1022" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2277" y="1022" width="7" height="48" rx="14" ry="14" fill="#0F9D68"/>
+<text x="2295" y="1043.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">Screenshots</text>
+<text x="2295" y="1066.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">Arabic workflow</text>
+<rect x="1743" y="1084" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1743" y="1084" width="7" height="48" rx="14" ry="14" fill="#0A8F9E"/>
+<text x="1761" y="1105.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">Docker run</text>
+<text x="1761" y="1128.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">one-command demo</text>
+<rect x="1921" y="1084" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="1921" y="1084" width="7" height="48" rx="14" ry="14" fill="#0A8F9E"/>
+<text x="1939" y="1105.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">Legal note</text>
+<text x="1939" y="1128.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">not legal advice</text>
+<rect x="2099" y="1084" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2099" y="1084" width="7" height="48" rx="14" ry="14" fill="#0A8F9E"/>
+<text x="2117" y="1105.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">Test cases</text>
+<text x="2117" y="1128.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">golden set</text>
+<rect x="2277" y="1084" width="165" height="48" rx="14" ry="14" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.25" opacity="1"/>
+<rect x="2277" y="1084" width="7" height="48" rx="14" ry="14" fill="#0A8F9E"/>
+<text x="2295" y="1105.6200000000001" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="14.5" font-weight="800" text-anchor="start" opacity="1">CV proof</text>
+<text x="2295" y="1128.5700000000002" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="500" text-anchor="start" opacity="1">4 bullets max</text>
+<rect x="54" y="1185" width="2452" height="235" rx="18" ry="18" fill="#FFFFFF" stroke="#D7E2F2" stroke-width="1.4" opacity="1"/>
+<rect x="54" y="1185" width="2452" height="42" rx="18" ry="18" fill="#0F3AA6"/>
+<rect x="54" y="1209" width="2452" height="18" fill="#0F3AA6"/>
+<text x="1280.0" y="1213" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="19" font-weight="800" text-anchor="middle" opacity="1">END-TO-END CASE LIFECYCLE</text>
+<rect x="82.0" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="110.0" cy="1283" r="21" fill="#1464E9"/>
+<text x="110.0" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">1</text>
+<text x="140.0" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Ask case</text>
+<text x="140.0" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">question or case details</text>
+<line x1="369.5" y1="1309" x2="381.5" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="383.5" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="411.5" cy="1283" r="21" fill="#1464E9"/>
+<text x="411.5" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">2</text>
+<text x="441.5" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Authenticate &amp; classify</text>
+<text x="441.5" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">user, role, tenant,</text>
+<text x="441.5" y="1329" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">intent</text>
+<line x1="671.0" y1="1309" x2="683.0" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="685.0" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="713.0" cy="1283" r="21" fill="#1464E9"/>
+<text x="713.0" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">3</text>
+<text x="743.0" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Retrieve policies &amp; laws</text>
+<text x="743.0" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">RAG + citations</text>
+<line x1="972.5" y1="1309" x2="984.5" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="986.5" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="1014.5" cy="1283" r="21" fill="#1464E9"/>
+<text x="1014.5" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">4</text>
+<text x="1044.5" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Plan tool calls</text>
+<text x="1044.5" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">agent task plan</text>
+<line x1="1274.0" y1="1309" x2="1286.0" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="1288.0" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="1316.0" cy="1283" r="21" fill="#1464E9"/>
+<text x="1316.0" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">5</text>
+<text x="1346.0" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Reason &amp; calculate</text>
+<text x="1346.0" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">leave / EOSB / risks</text>
+<line x1="1575.5" y1="1309" x2="1587.5" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="1589.5" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="1617.5" cy="1283" r="21" fill="#1464E9"/>
+<text x="1617.5" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">6</text>
+<text x="1647.5" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Approval if needed</text>
+<text x="1647.5" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">HR / legal review</text>
+<line x1="1877.0" y1="1309" x2="1889.0" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="1891.0" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="1919.0" cy="1283" r="21" fill="#1464E9"/>
+<text x="1919.0" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">7</text>
+<text x="1949.0" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Deliver response</text>
+<text x="1949.0" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">answer + actions</text>
+<line x1="2178.5" y1="1309" x2="2190.5" y2="1309" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)"/>
+<rect x="2192.5" y="1255" width="285.5" height="108" rx="16" ry="16" fill="#FFFFFF" stroke="#C7D8F4" stroke-width="1.2" opacity="1"/>
+<circle cx="2220.5" cy="1283" r="21" fill="#1464E9"/>
+<text x="2220.5" y="1291" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="21" font-weight="850" text-anchor="middle" opacity="1">8</text>
+<text x="2250.5" y="1289" fill="#0B122B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="16" font-weight="850" text-anchor="start" opacity="1">Log &amp; improve</text>
+<text x="2250.5" y="1313" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13.2" font-weight="520" text-anchor="start" opacity="1">trace + feedback</text>
+<path d="M 2346 1370 L 2346 1390 L 214 1390 L 214 1373" stroke="#1464E9" stroke-width="2.0" fill="none" marker-end="url(#arrow)" stroke-dasharray="4,6"/>
+<text x="2464" y="1388" fill="#64748B" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="13" font-weight="700" text-anchor="end" opacity="1">continuous improvement loop</text>
+<text x="80" y="1405" fill="#334155" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="650" text-anchor="start" opacity="1">Flow legend: solid blue = primary control flow  •  dashed teal = tool/data calls  •  dashed purple = agent coordination  •  dotted blue = observability feedback</text>
+<text x="2480" y="1405" fill="#0F3AA6" font-family="Inter, Segoe UI, Arial, DejaVu Sans, sans-serif" font-size="15" font-weight="850" text-anchor="end" opacity="1">Secure by design • Audit-ready • Arabic-first</text>
+</svg>

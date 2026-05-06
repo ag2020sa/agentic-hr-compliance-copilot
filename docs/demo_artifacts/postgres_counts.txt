@@ -1,0 +1,4 @@
+cases | audit_events | notifications 
+-------+--------------+---------------
+    61 |          109 |            93
+(1 row)

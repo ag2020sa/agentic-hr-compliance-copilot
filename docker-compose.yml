@@ -1,0 +1,48 @@
+services:
+  api:
+    build: ./backend
+    container_name: agentic_hr_api
+    ports:
+      - "8001:8000"
+    environment:
+      - APP_ENV=demo
+      - APP_STORAGE_BACKEND=postgres
+      - DATABASE_URL=postgresql://agentic_hr:agentic_hr_demo@postgres:5432/agentic_hr
+      - POSTGRES_HOST=postgres
+      - REDIS_HOST=redis
+      - QDRANT_HOST=qdrant
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      qdrant:
+        condition: service_started
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: agentic_hr_postgres
+    environment:
+      POSTGRES_DB: agentic_hr
+      POSTGRES_USER: agentic_hr
+      POSTGRES_PASSWORD: agentic_hr_demo
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U agentic_hr -d agentic_hr"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: agentic_hr_redis
+    ports:
+      - "6380:6379"
+
+  qdrant:
+    image: qdrant/qdrant:v1.9.2
+    container_name: agentic_hr_qdrant
+    ports:
+      - "6335:6333"
+      - "6336:6334"

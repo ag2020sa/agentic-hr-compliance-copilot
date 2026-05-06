@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-05-06T12:38:08.141Z",
+  "tenant_id": "portfolio-demo-1778071086449",
+  "frontend_url": "http://127.0.0.1:5173",
+  "screenshots": [
+    "docs/demo_artifacts/screenshots/frontend_workspace_demo.png",
+    "docs/demo_artifacts/screenshots/frontend_audit_demo.png",
+    "docs/demo_artifacts/screenshots/frontend_ops_demo.png"
+  ]
+}

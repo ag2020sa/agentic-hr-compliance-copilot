@@ -1,0 +1,80 @@
+{
+  "generated_at_utc": "2026-05-06T12:38:01.268368+00:00",
+  "status": "ok",
+  "base_url": "http://localhost:8001",
+  "tenant_id": "demo-run-1778071081",
+  "scenarios": {
+    "annual_leave": {
+      "case_id": "CASE-2026-AFC30BB0",
+      "intent": "annual_leave",
+      "risk_level": "low",
+      "case_status": "completed",
+      "citation_count": 2,
+      "tool_calls": [
+        "hris.get_employee_profile",
+        "payroll.get_leave_balance"
+      ]
+    },
+    "termination_approval": {
+      "case_id": "CASE-2026-45F40266",
+      "intent": "termination",
+      "initial_risk_level": "high",
+      "initial_case_status": "approval_pending",
+      "approved_case_status": "approved",
+      "requires_human_approval_after_decision": false
+    },
+    "feedback": {
+      "feedback_count": 1,
+      "average_feedback_rating": 5.0
+    },
+    "audit": {
+      "audit_event_count": 3,
+      "event_types": [
+        "case_analysis",
+        "human_approval_decision",
+        "feedback_recorded"
+      ]
+    },
+    "analytics": {
+      "total_cases": 2,
+      "by_case_status": {
+        "approved": 1,
+        "completed": 1
+      },
+      "approval_metrics": {
+        "requires_human_approval": 0,
+        "recorded_approvals": 1,
+        "denied_approval_attempts": 0
+      },
+      "feedback_metrics": {
+        "feedback_count": 1,
+        "average_rating": 5.0
+      },
+      "notification_metrics": {
+        "queued_notifications": 3
+      },
+      "usage_metrics": {
+        "average_analysis_latency_ms": 9.61,
+        "average_tool_call_count": 2.5,
+        "average_citation_count": 1.5
+      }
+    },
+    "llmops_and_documents": {
+      "document_sources": 2,
+      "active_prompt_version": "arabic_hr_response_v1",
+      "evaluation": {
+        "passed_tests": 5,
+        "total_tests": 5,
+        "average_score": 1.0
+      }
+    },
+    "notifications": {
+      "notification_count": 3,
+      "event_types": [
+        "approval_decision_recorded",
+        "approval_requested",
+        "feedback_recorded"
+      ]
+    }
+  }
+}
